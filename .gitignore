@@ -4,3 +4,4 @@ tls.crt
 *.crt
 .env
 response
+*.log
